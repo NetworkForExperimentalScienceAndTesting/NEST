@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+body {
+  font-family: theme(fontFamily.mono);
+}
+
+/* Subtle scanline/grain effect */
+.scanline:before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.02) 50%, transparent 50%);
+  background-size: 100% 2px;
+  mix-blend-mode: overlay;
+  opacity: .2;
+}
+
+.redacted {
+  background: #0B0C0D;
+  color: transparent;
+  text-shadow: 0 0 6px rgba(231,231,231,0.15);
+}

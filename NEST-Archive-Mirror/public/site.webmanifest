@@ -1,0 +1,16 @@
+{
+  "name": "NEST \u2014 Archive Mirror",
+  "short_name": "NEST",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0C0D",
+  "theme_color": "#0B0C0D",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
